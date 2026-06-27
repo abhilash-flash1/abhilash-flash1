@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Abhilash 👋
 
-<!--
-**abhilash-flash1/abhilash-flash1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer & AI/ML Enthusiast based in Hyderabad, India.
 
-Here are some ideas to get you started:
+I build and ship real products — solo, end to end, from idea to deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+What I Do
+
+
+🔧 Build full-stack web applications
+🤖 Integrate AI/ML into real products
+☁️ Deploy on cloud — Vercel, Render, MongoDB Atlas
+🔐 Implement secure authentication systems
+
+
+
+Tech I Work With
+
+Python · Java · SQL · JavaScript · Node.js · Express.js · MongoDB · REST APIs · Git · Machine Learning
